@@ -8,7 +8,13 @@ public class MassEntityLab : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MassEntity", "StructUtils", "MassCommon", "MassMovement", "MassSpawner", "MassRepresentation" });
+		PublicDependencyModuleNames.AddRange(new string[]
+		{
+			"Core", "CoreUObject", "Engine", "InputCore",
+			"EnhancedInput", "MassEntity", "MassCommon",
+			"MassMovement", "MassSpawner", "MassRepresentation",
+			"MassNavigation", "DeveloperSettings"
+		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
 
